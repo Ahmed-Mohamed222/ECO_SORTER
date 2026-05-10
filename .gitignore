@@ -1,0 +1,23 @@
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+
+# Extracted project files (development only)
+extracted/
+
+# Fix script (development only)
+fix_project.py
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*~ 
